@@ -1,249 +1,249 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "source": "https://telegram.exposed",
   "method": "https://telegram.exposed/methodology",
   "license": "CC BY 4.0",
   "top_per_language": 1000,
   "totals": {
-    "groups": 404430,
-    "languages": 84,
-    "members": 1087579815,
+    "groups": 419379,
+    "languages": 86,
+    "members": 1116436570,
     "min_groups": 1000
   },
   "languages": [
     {
       "code": "ru",
       "name": "Russian",
-      "live_groups": 151055,
+      "live_groups": 157125,
       "rows": 1000
     },
     {
       "code": "en",
       "name": "English",
-      "live_groups": 56513,
+      "live_groups": 57327,
       "rows": 1000
     },
     {
       "code": "zh",
       "name": "Chinese",
-      "live_groups": 49551,
+      "live_groups": 51599,
       "rows": 1000
     },
     {
       "code": "fa",
       "name": "Persian",
-      "live_groups": 29187,
+      "live_groups": 30088,
       "rows": 1000
     },
     {
       "code": "ar",
       "name": "Arabic",
-      "live_groups": 16862,
+      "live_groups": 17802,
       "rows": 1000
     },
     {
       "code": "uz",
       "name": "Uzbek",
-      "live_groups": 15158,
+      "live_groups": 17764,
       "rows": 1000
     },
     {
       "code": "uk",
       "name": "Ukrainian",
-      "live_groups": 9742,
+      "live_groups": 10082,
       "rows": 1000
     },
     {
       "code": "az",
       "name": "Azerbaijani",
-      "live_groups": 9660,
+      "live_groups": 9126,
       "rows": 1000
     },
     {
       "code": "id",
       "name": "Indonesian",
-      "live_groups": 8266,
+      "live_groups": 8347,
       "rows": 1000
     },
     {
       "code": "es",
       "name": "Spanish",
-      "live_groups": 7463,
+      "live_groups": 7936,
       "rows": 1000
     },
     {
       "code": "tr",
       "name": "Turkish",
-      "live_groups": 5875,
+      "live_groups": 6023,
       "rows": 1000
     },
     {
       "code": "pt",
       "name": "Portuguese",
-      "live_groups": 4533,
+      "live_groups": 4499,
       "rows": 1000
     },
     {
       "code": "vi",
       "name": "Vietnamese",
-      "live_groups": 4254,
+      "live_groups": 4334,
       "rows": 1000
     },
     {
       "code": "my",
       "name": "my",
-      "live_groups": 3698,
+      "live_groups": 4021,
       "rows": 1000
     },
     {
       "code": "it",
       "name": "Italian",
-      "live_groups": 2289,
+      "live_groups": 2343,
       "rows": 1000
     },
     {
       "code": "am",
       "name": "am",
-      "live_groups": 2064,
+      "live_groups": 2241,
       "rows": 1000
     },
     {
       "code": "de",
       "name": "German",
-      "live_groups": 1948,
+      "live_groups": 1988,
       "rows": 1000
     },
     {
       "code": "kk",
       "name": "kk",
-      "live_groups": 1494,
-      "rows": 1000
-    },
-    {
-      "code": "fr",
-      "name": "French",
-      "live_groups": 1112,
+      "live_groups": 1550,
       "rows": 1000
     },
     {
       "code": "km",
       "name": "km",
-      "live_groups": 1099,
+      "live_groups": 1199,
       "rows": 1000
     },
     {
       "code": "bn",
       "name": "Bengali",
-      "live_groups": 1091,
+      "live_groups": 1176,
+      "rows": 1000
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "live_groups": 1156,
       "rows": 1000
     },
     {
       "code": "ko",
       "name": "Korean",
-      "live_groups": 1010,
+      "live_groups": 1052,
       "rows": 1000
     }
   ],
   "categories": [
     {
       "name": "Friends & Chat",
-      "live_groups": 67878
+      "live_groups": 70170
     },
     {
       "name": "Cities & Local",
-      "live_groups": 36617
+      "live_groups": 38214
     },
     {
       "name": "Deals & Shopping",
-      "live_groups": 31942
+      "live_groups": 33097
     },
     {
       "name": "Crypto & Web3",
-      "live_groups": 27163
+      "live_groups": 27600
     },
     {
       "name": "Gaming",
-      "live_groups": 25892
+      "live_groups": 27077
     },
     {
       "name": "Education & Study",
-      "live_groups": 21210
+      "live_groups": 22348
     },
     {
       "name": "Jobs & Freelance",
-      "live_groups": 15036
+      "live_groups": 15412
     },
     {
       "name": "Marketing & Growth",
-      "live_groups": 13931
+      "live_groups": 14745
     },
     {
       "name": "Tech & Gadgets",
-      "live_groups": 8703
+      "live_groups": 9132
     },
     {
       "name": "News & Politics",
-      "live_groups": 8370
+      "live_groups": 8474
     },
     {
       "name": "Telegram Tools & Bots",
-      "live_groups": 7668
+      "live_groups": 8044
     },
     {
       "name": "Personal Finance",
-      "live_groups": 6945
+      "live_groups": 7437
     },
     {
       "name": "Religion & Spirituality",
-      "live_groups": 6637
+      "live_groups": 6830
     },
     {
       "name": "Cars & Motorcycles",
-      "live_groups": 6087
+      "live_groups": 6338
     },
     {
       "name": "Health & Wellness",
-      "live_groups": 5460
+      "live_groups": 5812
     },
     {
       "name": "Travel",
-      "live_groups": 5161
+      "live_groups": 5420
     },
     {
       "name": "Music",
-      "live_groups": 4903
+      "live_groups": 5135
     },
     {
       "name": "Trading & Forex",
-      "live_groups": 4772
+      "live_groups": 4907
     },
     {
       "name": "Programming",
-      "live_groups": 3576
+      "live_groups": 3731
     },
     {
       "name": "Books & Writing",
-      "live_groups": 3444
+      "live_groups": 3609
     },
     {
       "name": "Startups & Business",
-      "live_groups": 3413
-    },
-    {
-      "name": "Sports",
-      "live_groups": 3163
+      "live_groups": 3446
     },
     {
       "name": "Food & Cooking",
-      "live_groups": 3008
+      "live_groups": 3324
+    },
+    {
+      "name": "Sports",
+      "live_groups": 3258
     },
     {
       "name": "Movies & TV",
-      "live_groups": 2977
+      "live_groups": 3168
     },
     {
-      "name": "Football",
-      "live_groups": 2943
+      "name": "Pets & Animals",
+      "live_groups": 3088
     }
   ]
 }
